@@ -10,7 +10,7 @@
     "check": "node --check backend/server.js && node --check frontend/app.js && node --test test/*.test.js"
   },
   "dependencies": {
-    "ws": "8.22.0",
+    "ws": "8.23.0",
     "web-push": "3.6.7"
   },
   "engines": {
